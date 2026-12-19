@@ -17,7 +17,8 @@
         "less": "cd $dir && lessc $fileName $fileNameWithoutExt.css"
     },
     "git.autofetch": true,
-    "workbench.colorTheme": "Dark Modern",
+    "workbench.colorTheme": "CodeSandbox Dark",
     "workbench.sideBar.location": "right",
-    "files.autoGuessEncoding": true
+    "files.autoGuessEncoding": true,
+    "liveServer.settings.CustomBrowser": "chrome:PrivateMode"
 }
